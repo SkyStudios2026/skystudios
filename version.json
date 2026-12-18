@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.3\",\"tamano\":122616398,\"sha256\":\"1cd7d978444d34a3d14335caf6e4635dc22f9f24b2ac6382ae5e2b51975b0d13\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.3/SkyStudios-Instalador.exe\",\"cambios\":[\"Transiciones con stickers y sonido al cambiar de pantalla\",\"El icono de refrescar tiene una luz: verde, amarilla o roja\",\"Para seguir jugando hay que instalar las actualizaciones\"]}",
-  "firma": "i0xVI91BXuArLXQHxO7vv9MaEKrE8VTzwsy7ydfPlwUebPEyU018BKBY772m2dcyqFCRSJc0wlMz3V8dujhpAA=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.4\",\"tamano\":122616352,\"sha256\":\"691e085289355a6820d4571e12855a9b4b740a9c43e1eb4d4ffb868cc485a550\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.4/SkyStudios-Instalador.exe\",\"cambios\":[\"Transiciones con stickers y sonido al cambiar de pantalla\",\"El icono de refrescar tiene una luz: verde, amarilla o roja\",\"Para seguir jugando hay que instalar las actualizaciones\"]}",
+  "firma": "Qd7kTCghBd2RAfRNfgvgSkt0009llGMMd9Q8UdgOB8mX/Ovf2cb5uXuWGpXZqtFOjkFiu/H+xQv/CFWcH6EPCA=="
 }
