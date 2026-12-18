@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.5\",\"tamano\":122616819,\"sha256\":\"3d6852c7bdf321a6fe65face604a7042116b90989b3a019cb83e8d1567366216\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.5/SkyStudios-Instalador.exe\",\"cambios\":[\"Transiciones con stickers y sonido al cambiar de pantalla\",\"El icono de refrescar tiene una luz: verde, amarilla o roja\",\"Al actualizar, el juego se cierra solo si estaba abierto\",\"Para seguir jugando hay que instalar las actualizaciones\"]}",
-  "firma": "LEZbt0iZn2L6nyrKf/IKjGR3ZGtGF/qckql++EOhAl9hYuzMvXZIi224RN5q2Uvg1f2K6rDku4JfCLpIRSWrDA=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.6\",\"tamano\":122616546,\"sha256\":\"67725624d4b67f95e4bcc685a6d96656736178bea081ad981cdfdd202b5327a2\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.6/SkyStudios-Instalador.exe\",\"cambios\":[\"Transiciones con stickers y sonido al cambiar de pantalla\",\"El icono de refrescar tiene una luz: verde, amarilla o roja\",\"Comprueba que tengas la última versión antes de jugar\",\"Al actualizar, el juego se cierra solo si estaba abierto\"]}",
+  "firma": "JIzyzA7eWHDjNAlJ7UZpUOIXHVWNVTb+Gv3/t8789UL+w8ICQwjvkppOqM3+nd7wtRd4itbW3lU5mYsiXyXvCw=="
 }
