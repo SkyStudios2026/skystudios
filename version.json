@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.1\",\"tamano\":122484227,\"sha256\":\"7b5ecd568ef13f2cad889c54f4facc9e9a3d5fb08997099fd51c6a73de0dc68a\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.1/SkyStudios-Instalador.exe\",\"cambios\":[\"Entrada al servidor más segura\",\"Limpieza más rápida al abrir\"]}",
-  "firma": "2C5vp+1Xi0ItaNqJHSm+2OJunSa8WgSGHigyPJ63Lyi0XXe5MWG1QbZPTjly2dS+WLAcrHKdRx/9p6BDKlO+CQ=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.2\",\"tamano\":122616075,\"sha256\":\"4a5f4647e5b698031d4b2bee0b637b4de4681f033c313bc6e4b1754e78af4c3d\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.2/SkyStudios-Instalador.exe\",\"cambios\":[\"Transiciones nuevas al entrar y al cambiar de pantalla\",\"El icono de refrescar tiene una luz: verde, amarilla o roja\",\"Para seguir jugando hay que instalar las actualizaciones\"]}",
+  "firma": "cvJPt32pplQHsVp9rqNJgri/1Z3xGrXR2N3aFqWY5JsRds6wvuQj7BYt6aTwtyHDurArzlSUSApbmAGOlcgNCg=="
 }
