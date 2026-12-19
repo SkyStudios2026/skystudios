@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.7\",\"tamano\":122621254,\"sha256\":\"ea6f0387529ed677687a8121e77c1ec663d8ee97a76b55236475ff5251f2a715\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.7/SkyStudios-Instalador.exe\",\"cambios\":[\"Al pulsar Jugar, se usa siempre la última lista del evento\",\"Si cierras Sky Studios, también se cierra el juego\",\"Si abres Sky Studios dos veces, te lleva a la ventana que ya estaba abierta\",\"La dirección del servidor ya no queda guardada a la vista\",\"Avisos de actualización también en inglés\"]}",
-  "firma": "F5CVBbwlFnRHrUEls8VGE3eN0F19XlpgWIsaMSbwsrOmxUuIaZlppPyWzo4urq0TiYum4x3TKQ+C27NTCZaIAA=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.8\",\"tamano\":122620940,\"sha256\":\"7b652805dafb0daefd4f2115fbdccb8eedeb68746c420f2d622c0776dbda85d9\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.8/SkyStudios-Instalador.exe\",\"cambios\":[\"Si cierras Sky Studios, también se cierra el juego\",\"Si abres Sky Studios dos veces, te lleva a la ventana que ya estaba abierta\",\"Si ya no tienes acceso a una instancia, se quita de tu PC\",\"Ajustes y mejoras para los jugadores\"]}",
+  "firma": "fclZAHJERCLJasDQsMhm2pGqSKZD+LAApMu09KtaLxI6BPRiOkBXKRyhMHcKw+0+8PDXaG9uYJ399DLjKYQDDw=="
 }
