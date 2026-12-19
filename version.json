@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.9\",\"tamano\":122621064,\"sha256\":\"08c32641feaa079f234160dcce23b04b10cc569250154521de33aea42d9d8078\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.9/SkyStudios-Instalador.exe\",\"cambios\":[\"Si cierras Sky Studios, también se cierra el juego\",\"Si abres Sky Studios dos veces, te lleva a la ventana que ya estaba abierta\",\"Arreglos y mejoras para los jugadores\"]}",
-  "firma": "s5TiH+G/E1t0Xr9/yYZkmxXcrZRs1k9t8/9mph47cyHij6JTV1TOYZm/7EwdGKrUeP32JT9yyhFUVTAjvWiQAg=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.10\",\"tamano\":122621183,\"sha256\":\"08453b456ce2e195b1c1eeab606aab5b6d117cdfb7917de81638905f1ca9aa62\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.10/SkyStudios-Instalador.exe\",\"cambios\":[\"Arreglos y mejoras para los jugadores\"]}",
+  "firma": "zygsRYSPvcKNoydaZ/ilY2bocEBZxPYq99I4wx6XYgjJG5FsS+7ZkkAbD1wUJ6oW9lqeTdAs+krwmbAIXQ4aDw=="
 }
