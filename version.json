@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.3.10\",\"tamano\":122621183,\"sha256\":\"08453b456ce2e195b1c1eeab606aab5b6d117cdfb7917de81638905f1ca9aa62\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.3.10/SkyStudios-Instalador.exe\",\"cambios\":[\"Arreglos y mejoras para los jugadores\"]}",
-  "firma": "zygsRYSPvcKNoydaZ/ilY2bocEBZxPYq99I4wx6XYgjJG5FsS+7ZkkAbD1wUJ6oW9lqeTdAs+krwmbAIXQ4aDw=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.4.0\",\"tamano\":122633867,\"sha256\":\"8f48fb7a0eaa94ccc739c946d0c82d24bf824c4cfbde30b8f3ee3793b1c4913d\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.4.0/SkyStudios-Instalador.exe\",\"cambios\":[\"Tarjeta con tu QR: un clic la copia y la pegas en tu ticket\",\"Cuando te aceptan entras solo, sin pegar ninguna llave\",\"Nuevo apartado de fotos para verlas y copiarlas\",\"Pantalla de entrar y configuración renovadas\",\"La ventana se puede maximizar\",\"Mejoras en el launcher\"]}",
+  "firma": "J7g5rO03+0CI5L/0dgxasXq5eYXHLeReZJeLNPcRm1b794HEoqLgigZZ8xQrKn3H3S5stzPbch/gdZtfcmH/AA=="
 }
