@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.4.0\",\"tamano\":122633867,\"sha256\":\"8f48fb7a0eaa94ccc739c946d0c82d24bf824c4cfbde30b8f3ee3793b1c4913d\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.4.0/SkyStudios-Instalador.exe\",\"cambios\":[\"Tarjeta con tu QR: un clic la copia y la pegas en tu ticket\",\"Cuando te aceptan entras solo, sin pegar ninguna llave\",\"Nuevo apartado de fotos para verlas y copiarlas\",\"Pantalla de entrar y configuración renovadas\",\"La ventana se puede maximizar\",\"Mejoras en el launcher\"]}",
-  "firma": "J7g5rO03+0CI5L/0dgxasXq5eYXHLeReZJeLNPcRm1b794HEoqLgigZZ8xQrKn3H3S5stzPbch/gdZtfcmH/AA=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.5.0\",\"tamano\":122637414,\"sha256\":\"335b84a57a6f40509e8552a6a5fd22ad2894cf7bef614ac28d5f0f01cb141a48\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.5.0/SkyStudios-Instalador.exe\",\"cambios\":[\"Ya puedes entrar con tu cuenta de Microsoft\",\"Nuevo diseño de los iconos de los eventos\",\"Pulsa tu nombre para ver tu cuenta\",\"Mejoras en el launcher\"]}",
+  "firma": "4uHM8dE4fyVhUG0MB3Z/sV8kmJ5vbAqDCcs8TKlsQ8ZTKzUEFmPbHQEBSoazZVw85AjXlKnuZrhH9H3OhaLrBw=="
 }
