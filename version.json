@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.5.0\",\"tamano\":122637414,\"sha256\":\"335b84a57a6f40509e8552a6a5fd22ad2894cf7bef614ac28d5f0f01cb141a48\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.5.0/SkyStudios-Instalador.exe\",\"cambios\":[\"Ya puedes entrar con tu cuenta de Microsoft\",\"Nuevo diseño de los iconos de los eventos\",\"Pulsa tu nombre para ver tu cuenta\",\"Mejoras en el launcher\"]}",
-  "firma": "4uHM8dE4fyVhUG0MB3Z/sV8kmJ5vbAqDCcs8TKlsQ8ZTKzUEFmPbHQEBSoazZVw85AjXlKnuZrhH9H3OhaLrBw=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.5.1\",\"tamano\":122637062,\"sha256\":\"50a689e2fe2fd16556f255005f8d71c32165218e56591791a9ee0ffa85d893ac\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.5.1/SkyStudios-Instalador.exe\",\"cambios\":[\"Mejoras al entrar con tu cuenta de Microsoft\"]}",
+  "firma": "E2df14tfM9qF0BksUCeiDc8k/iQ1Pz9P073JTIzDw9/1goK5EmYTZS3FxgMYhx0Es1I1IU+QKkhnS47Bh6GKCA=="
 }
