@@ -1,4 +1,4 @@
 {
-  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.5.2\",\"tamano\":122636900,\"sha256\":\"26681fc74ee28ed3f9089d44ff2c0fbe43343ca8e60296a7214e9a321e12e4d8\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.5.2/SkyStudios-Instalador.exe\",\"cambios\":[\"Busca cambios al momento mientras esperas que te acepten\"]}",
-  "firma": "nNxUqI9jNMrJ9B3/AFmvBFBCsxzarV24tx5FtDsU0SfaQAPq5x6ZT4yN9DBo6ZHEz4+9FsfugHXeEel84DaFDg=="
+  "datos": "{\"tipo\":\"cliente\",\"version\":\"0.5.3\",\"tamano\":122637481,\"sha256\":\"f5c3486d7b402aae8a5cf720a1cd4c326f5cb9a692d930248624ade97ecdf59f\",\"url\":\"https://github.com/SkyStudios2026/skystudios/releases/download/cliente-v0.5.3/SkyStudios-Instalador.exe\",\"cambios\":[\"Mejoras en el launcher\"]}",
+  "firma": "jzmITPptsk6SGwx6Fiif2Hg9ThQ8dWeVEofWAZdf2Uv8Z6V1/ao7V6ac+iVeEQiCvi/O3RlQEVT/Fxgm6UICAA=="
 }
